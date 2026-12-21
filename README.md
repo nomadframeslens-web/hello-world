@@ -1,2 +1,1 @@
-# hello-world
-Experiments and learning notes
+# hello-world — experiments and learning notes
